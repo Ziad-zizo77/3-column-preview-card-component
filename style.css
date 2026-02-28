@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css?family=Lexend+Deca:regular,600");
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+:root {
+  --Gold500: hsl(31, 77%, 52%);
+  --Cyan800: hsl(184, 100%, 22%);
+  --Green950: hsl(179, 100%, 13%);
+  --Color-p: hsla(0, 0%, 100%, 0.75);
+  --Gray100: hsl(0, 0%, 95%);
+  --font-sans: "Lexend Deca", sans-serif;
+}
+html {
+  font-size: calc(15rem / 16);
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+  background-color: var(--Gray100);
+  font-family: var(--font-sans);
+  padding: 3rem 1.5rem;
+}
+.cards {
+  max-width: 60rem;
+  display: flex;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.card {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+.card:nth-child(1) {
+  background-color: var(--Gold500);
+}
+.card:nth-child(2) {
+  background-color: var(--Cyan800);
+}
+.card:nth-child(3) {
+  background-color: var(--Green950);
+}
+.card .icon {
+  width: 5rem;
+  aspect-ratio: 8/5;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  line-height: 1.5;
+  flex: 1;
+}
+.content .title {
+  color: var(--Gray100);
+  font-size: 2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.content .description {
+  color: var(--Color-p);
+  flex-grow: 1;
+  font-size: 1.15rem;
+}
+.content .btn {
+  cursor: pointer;
+  align-items: flex-start;
+  padding: 0.75rem 1rem;
+  border-radius: 5rem;
+  border: 0.25rem solid transparent;
+  width: fit-content;
+  background-color: var(--Gray100);
+  transition: all 0.3s ease;
+}
+.card:nth-child(1) .btn {
+  color: var(--Gold500);
+}
+.card:nth-child(2) .btn {
+  color: var(--Cyan800);
+}
+.card:nth-child(3) .btn {
+  color: var(--Green950);
+}
+.content .btn:hover {
+  color: var(--Gray100);
+  background-color: transparent;
+  border-color: var(--Gray100);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .content .btn {
+    transition: none !important;
+  }
+}
+@media (max-width:45rem) {
+  .cards {
+    flex-direction: column;
+  }
+  .card .description {
+    font-size: 1.1rem;
+    flex-grow: 0;
+  }
+}
