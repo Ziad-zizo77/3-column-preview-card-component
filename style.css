@@ -1,4 +1,5 @@
-@import url("https://fonts.googleapis.com/css?family=Lexend+Deca:regular,600");
+@import url("https://fonts.googleapis.com/css?family=Lexend+Deca:regular");
+@import url("https://fonts.googleapis.com/css?family=Big+Shoulders:700");
 * {
   margin: 0;
   padding: 0;
@@ -13,6 +14,7 @@
   --Color-p: hsla(0, 0%, 100%, 0.75);
   --Gray100: hsl(0, 0%, 95%);
   --font-sans: "Lexend Deca", sans-serif;
+  --font-cursive: "Big Shoulders", cursive;
 }
 html {
   font-size: calc(15rem / 16);
@@ -61,15 +63,17 @@ body {
 }
 .content .title {
   color: var(--Gray100);
-  font-size: 2rem;
+  font-size: 2.4rem;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: 0;
+  font-family: var(--font-cursive);
 }
 .content .description {
   color: var(--Color-p);
   flex-grow: 1;
   font-size: 1.15rem;
-  padding-bottom: 3rem;
+  margin-bottom: 5rem;
 }
 .content .btn {
   cursor: pointer;
@@ -108,6 +112,6 @@ body {
   .card .description {
     font-size: 1.1rem;
     flex-grow: 0;
-    padding-bottom: 0;;
+    margin-bottom: 0;
   }
 }
